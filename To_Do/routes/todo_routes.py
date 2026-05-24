@@ -17,7 +17,7 @@ def view_tasks():
 
 # GET : Fetch task by ID
 @router.get('/tasks/{t_id}')
-def task_by_id(t_id: str = Path(..., description='Task ID', example='T001')):
+def task_by_id(t_id: str = Path(..., description='Task ID', examples=['T001'])):
     return crud.get_tasks_by_id(t_id)   
 
 # POST : Create new task
